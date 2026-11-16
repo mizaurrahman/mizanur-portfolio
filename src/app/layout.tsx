@@ -18,12 +18,17 @@ export const metadata: Metadata = {
   title: `${profile.name} — ${profile.role}`,
   description: profile.summary,
   metadataBase: new URL("https://mizanur.info"),
+  icons: {
+    icon: [{ url: "/favicon.png", type: "image/png" }],
+    apple: [{ url: "/apple-icon.png", type: "image/png" }],
+  },
   openGraph: {
     title: `${profile.name} — ${profile.role}`,
     description: profile.heroLead,
     url: "https://mizanur.info",
     siteName: profile.name,
     type: "website",
+    images: [{ url: "/photo.jpg" }],
   },
 };
 
