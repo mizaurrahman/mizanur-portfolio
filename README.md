@@ -1,17 +1,28 @@
 # Md. Mizanur Rahman — Portfolio
 
-Personal portfolio site for [Md. Mizanur Rahman](https://mizanur.info), Software Engineer.
+Personal portfolio rebuilt in a Velixo Demo 1–inspired Bento Suite layout.
 
-Inspired by the MyStory personal portfolio layout (Oswald + Lato, red accent, one-page resume sections).
-
-## Live
-
-https://mizanur.info
+Live target: [https://mizanur.info](https://mizanur.info)
 
 ## Stack
 
-Static HTML / CSS / JS. Hosted on Namecheap Stellar.
+- Next.js App Router + TypeScript
+- Static export for Namecheap Stellar (`output: "export"`)
+- Content sourced from the captioned CV in `public/Md_Mizanur_Rahman_CV.pdf`
 
 ## Local
 
-Open `index.html` in a browser, or serve the folder with any static server.
+```bash
+npm install
+npm run dev
+```
+
+Open [http://localhost:3000](http://localhost:3000).
+
+## Production build (Namecheap)
+
+```bash
+npm run build
+```
+
+Upload the contents of `out/` to your hosting root. Keep `_legacy/` for the previous static site reference only — it is not part of the build.
