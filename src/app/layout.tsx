@@ -46,7 +46,10 @@ export default function RootLayout({
           }}
         />
       </head>
-      <body className={`${spaceGrotesk.variable} ${archivo.variable}`}>
+      <body
+        className={`${spaceGrotesk.variable} ${archivo.variable}`}
+        suppressHydrationWarning
+      >
         <SiteShell>{children}</SiteShell>
       </body>
     </html>
