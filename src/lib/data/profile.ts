@@ -13,9 +13,9 @@ export const profile = {
   linkedin: "https://www.linkedin.com/in/mizanurrahman1010",
   github: "https://github.com/mizanurrahman1010",
   photo: "/photo.jpg",
-  cv: "/Md_Mizanur_Rahman_CV.pdf",
+  cv: "/Md_Mizanur_Rahman_CV.pdf?v=20261219",
   summary:
-    "Software Engineer with 5+ years building production web and mobile products in Scrum teams. Strongest on Vue.js, Quasar, and React for the web, Quasar and React Native for mobile, and Laravel REST APIs on the backend.",
+    "Software Engineer with 5+ years building production web and mobile products in Scrum teams. Strongest on React, Next.js, and Vue.js for the web, Quasar and React Native for mobile, and Laravel REST APIs on the backend.",
   heroLead:
     "I build production web and mobile products that merge clear interfaces with reliable releases.",
   mission:
@@ -25,7 +25,7 @@ export const profile = {
 export const philosophy = [
   {
     title: "Web UI Delivery",
-    body: "Production interfaces in Vue.js, Quasar, and React — from screen design through polished delivery.",
+    body: "Production interfaces in React, Next.js, Vue.js, and Quasar — from screen design through polished delivery.",
   },
   {
     title: "Mobile Apps",
@@ -37,7 +37,7 @@ export const philosophy = [
   },
   {
     title: "AI-Assisted Delivery",
-    body: "Daily Cursor workflows for faster features, refactors, debugging, and pull-request reviews.",
+    body: "Daily Cursor workflows plus AI model API integrations and automations for faster product delivery.",
   },
 ];
 
@@ -49,14 +49,14 @@ export const stats = [
 ];
 
 export const mastery = [
-  "Vue.js / Quasar",
   "React / Next.js",
+  "Vue.js / Quasar",
+  "JavaScript / HTML / CSS",
   "React Native",
-  "Laravel REST APIs",
+  "Laravel / Node.js APIs",
+  "AI APIs / Automations",
   "Cypress / TDD",
   "AWS / Docker / Terraform",
-  "Cursor / AI Delivery",
-  "Scrum / Git",
 ];
 
 export const missionPoints = [

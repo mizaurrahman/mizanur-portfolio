@@ -81,7 +81,7 @@ export default function HomePage() {
             <div className="stat-value">{stats[0].value}</div>
             <h3 className="stat-label">{stats[0].label}</h3>
             <p className="lead">
-              Building web and mobile products in Scrum teams with Cypress coverage and AI-assisted delivery.
+              Building web and mobile products in Scrum teams with Cypress coverage, AI model API integrations, and automations.
             </p>
           </section>
         </Reveal>

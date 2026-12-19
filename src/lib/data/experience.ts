@@ -5,8 +5,9 @@ export const experience = [
     place: "Gulshan, Dhaka · Web and Mobile",
     title: "Software Engineer",
     points: [
-      "Own production UI delivery in Vue.js, Quasar, and React, from screen design through Laravel REST API integration.",
+      "Own production UI delivery in React, Vue.js, and Quasar, from screen design through Laravel REST API integration.",
       "Ship mobile apps with Quasar and React Native, keeping navigation and shared UI patterns aligned with the web product.",
+      "Integrate AI model APIs and build automations that connect those models to product and internal workflows.",
       "Deploy and operate SuperCards on AWS with Docker, Terraform, Nginx, S3, and CloudFront.",
       "Use Cursor and AI-assisted workflows to speed up feature work, refactors, debugging, and PR reviews.",
       "Write Cypress end-to-end tests for critical user flows so regressions are caught before release.",
@@ -61,7 +62,7 @@ export const certifications = [
 export const skillGroups = [
   {
     title: "Frontend",
-    items: "Vue.js, Quasar, Vuex, React, Next.js, Redux, JavaScript (ES6+), HTML5, CSS3, Bootstrap 5",
+    items: "React, Next.js, Redux, Vue.js, Quasar, Vuex, JavaScript (ES6+), HTML5, CSS3, Bootstrap 5",
   },
   {
     title: "Mobile",
@@ -69,7 +70,7 @@ export const skillGroups = [
   },
   {
     title: "Backend",
-    items: "PHP, Laravel, Passport, Eloquent, REST APIs, Node.js, NestJS, FastAPI, Python, Java",
+    items: "PHP, Laravel, Passport, Eloquent, REST APIs, Node.js, Express.js, NestJS, FastAPI, Python, Java",
   },
   {
     title: "Data & Infra",
@@ -77,13 +78,13 @@ export const skillGroups = [
   },
   {
     title: "Quality & Delivery",
-    items: "Cypress, TDD, Cursor, AI-assisted development, Git, Agile, Scrum, SOLID",
+    items: "Cypress, TDD, Cursor, AI-assisted development, AI model API integrations, automations, Git, Agile, Scrum, SOLID",
   },
 ];
 
 export const workingSkills = [
-  { label: "Vue.js / Quasar", value: 92 },
   { label: "React / Next.js", value: 88 },
+  { label: "Vue.js / Quasar", value: 92 },
   { label: "Laravel / REST APIs", value: 85 },
   { label: "React Native / Mobile", value: 80 },
   { label: "Cypress / TDD", value: 78 },
