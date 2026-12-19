@@ -105,7 +105,7 @@ export default function HomePage() {
             <span className="card__label">08 / Journey</span>
             <h2 className="section-title">Technical Resume.</h2>
             <p className="lead">
-              Explore experience at Proficient Information Systems and Pretty Group, plus education and publications.
+              Explore experience at Proficient Information Systems, Pretty Group, and EastNetic, plus education and publications.
             </p>
             <div className="cta-row">
               <Link className="btn btn--solid" href="/resume/">

@@ -5,7 +5,7 @@ export const profile = {
   role: "Software Engineer",
   tagline: "Available for production builds",
   location: "Adabor, Dhaka 1207, Bangladesh",
-  address: "House 23, Road 01, Dhaka Housing, Adabor, Dhaka 1207",
+  address: "House 23, Road 01, Mehedibag, Adabor, Dhaka 1207",
   phone: "+880 1715-650787",
   phoneHref: "tel:+8801715650787",
   email: "mizanurrahman.reyad@gmail.com",
@@ -13,7 +13,7 @@ export const profile = {
   linkedin: "https://www.linkedin.com/in/mizanurrahman1010",
   github: "https://github.com/mizanurrahman1010",
   photo: "/photo.jpg",
-  cv: "/Md_Mizanur_Rahman_CV.pdf?v=20261219",
+  cv: "/Md_Mizanur_Rahman_CV.pdf?v=20261219c",
   summary:
     "Software Engineer with 5+ years building production web and mobile products in Scrum teams. Strongest on React, Next.js, and Vue.js for the web, Quasar and React Native for mobile, and Laravel REST APIs on the backend.",
   heroLead:
@@ -37,7 +37,7 @@ export const philosophy = [
   },
   {
     title: "AI-Assisted Delivery",
-    body: "Daily Cursor workflows plus AI model API integrations and automations for faster product delivery.",
+    body: "AI model API integrations, automations, local LLM integration, and daily Cursor workflows for faster product delivery.",
   },
 ];
 
@@ -55,8 +55,9 @@ export const mastery = [
   "React Native",
   "Laravel / Node.js APIs",
   "AI APIs / Automations",
+  "Local LLM / OpenClaw",
   "Cypress / TDD",
-  "AWS / Docker / Terraform",
+  "AWS / Docker / Kubernetes",
 ];
 
 export const missionPoints = [

@@ -5,23 +5,33 @@ export const experience = [
     place: "Gulshan, Dhaka · Web and Mobile",
     title: "Software Engineer",
     points: [
-      "Own production UI delivery in React, Vue.js, and Quasar, from screen design through Laravel REST API integration.",
-      "Ship mobile apps with Quasar and React Native, keeping navigation and shared UI patterns aligned with the web product.",
       "Integrate AI model APIs and build automations that connect those models to product and internal workflows.",
+      "Own production UI delivery in React, Vue.js, and Quasar, from screen design through Laravel REST API integration.",
+      "Ship mobile apps with Quasar and React Native, keeping shared UI patterns aligned with the web product.",
       "Deploy and operate SuperCards on AWS with Docker, Terraform, Nginx, S3, and CloudFront.",
-      "Use Cursor and AI-assisted workflows to speed up feature work, refactors, debugging, and PR reviews.",
-      "Write Cypress end-to-end tests for critical user flows so regressions are caught before release.",
+      "Use Cursor and AI-assisted workflows for faster delivery, debugging, and reviews; cover critical flows with Cypress.",
+      "Deliver in Scrum and partner with backend and QA on Laravel API contracts and release readiness.",
     ],
   },
   {
-    period: "Jul 2021 — Jan 2022",
-    company: "Pretty Group Ltd.",
-    place: "Gulshan, Dhaka",
+    period: "Jun 2021 — Jan 2022",
+    company: "Pretty Group",
+    place: "Gulshan, Dhaka, Bangladesh",
     title: "Software Developer",
     points: [
-      "Scoped features with the team and shipped them as production web applications.",
-      "Built product features with React, Next.js, Redux, Vue.js, Laravel, and MySQL, including a multi-vendor marketplace and an internal hiring site.",
+      "Built product features with React, Next.js, Redux, Vue.js, Laravel, and MySQL, including PrettyMart BD and an internal hiring site.",
       "Stabilized live applications by tracing defects, supporting integrations, and maintaining existing flows.",
+      "Worked in Scrum and presented progress in team and management reviews.",
+    ],
+  },
+  {
+    period: "Mar 2021 — Jun 2021",
+    company: "EastNetic",
+    place: "Lithuania · Part-time",
+    title: "Software Developer",
+    points: [
+      "Built and maintained web scraping and data-collection pipelines for structured data delivery.",
+      "Collaborated remotely with the team on feature delivery, debugging, and ongoing product improvements.",
     ],
   },
 ];
@@ -66,19 +76,35 @@ export const skillGroups = [
   },
   {
     title: "Mobile",
-    items: "Quasar, React Native, Capacitor, iOS, Android",
+    items: "Quasar, React Native, Flutter, Capacitor, iOS, Android",
+  },
+  {
+    title: "Testing",
+    items: "Cypress, Test-Driven Development (TDD)",
   },
   {
     title: "Backend",
-    items: "PHP, Laravel, Passport, Eloquent, REST APIs, Node.js, Express.js, NestJS, FastAPI, Python, Java",
+    items: "PHP, Laravel, Blade, REST APIs, Node.js, Express.js, NestJS, Python, FastAPI, SQLAlchemy, Alembic, JWT, Java, Spring Boot",
   },
   {
-    title: "Data & Infra",
-    items: "MySQL, PostgreSQL, MongoDB, Redis, Kafka, Firebase, RabbitMQ, AWS, Docker, Terraform, Nginx, CI/CD",
+    title: "Databases",
+    items: "MySQL, PostgreSQL, MongoDB, Redis, Kafka, SQLite, Firebase, RabbitMQ",
   },
   {
-    title: "Quality & Delivery",
-    items: "Cypress, TDD, Cursor, AI-assisted development, AI model API integrations, automations, Git, Agile, Scrum, SOLID",
+    title: "DevOps",
+    items: "AWS (EC2, S3, CloudFront, Route53), Docker, Kubernetes, Terraform, Nginx, CI/CD Redeploy",
+  },
+  {
+    title: "AI and Development",
+    items: "Cursor, AI-Assisted Development, AI Model API Integrations, Automations, AI Code Review, Local LLM Integration, Paperclip, OpenClaw",
+  },
+  {
+    title: "Practices",
+    items: "Git, Agile, Scrum, SDLC, SOLID, UML",
+  },
+  {
+    title: "Tools and IDEs",
+    items: "Cursor, VS Code, IntelliJ IDEA, PyCharm, Jira, Trello, Shopify",
   },
 ];
 
@@ -88,5 +114,5 @@ export const workingSkills = [
   { label: "Laravel / REST APIs", value: 85 },
   { label: "React Native / Mobile", value: 80 },
   { label: "Cypress / TDD", value: 78 },
-  { label: "AWS / Docker / Terraform", value: 82 },
+  { label: "AWS / Docker / Kubernetes", value: 82 },
 ];
