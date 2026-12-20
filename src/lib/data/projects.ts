@@ -7,12 +7,41 @@ export const projects = [
     summary:
       "Multi-tenant SaaS platform. Each customer works in its own workspace, with a Quasar web app and mobile builds in Quasar and React Native, backed by a Laravel API.",
     highlights: [
+      "Integrated the OpenAI API for AI résumé import, which reads an uploaded résumé and fills structured profile sections such as experience, education, and skills.",
       "Built tenant-aware product UI in Vue.js and Quasar, including shared component patterns.",
       "Shipped the mobile app with Quasar and React Native against the same Laravel API.",
-      "Deployed production on AWS with Docker, Terraform, S3, and CloudFront.",
+      "Deployed production on AWS: Laravel API on EC2 with Docker (MySQL, MongoDB, RabbitMQ, Nginx), frontend on S3 + CloudFront, infra with Terraform and Route53.",
       "Covered critical user flows with Cypress before release.",
     ],
-    stack: ["Quasar", "Vue.js", "React Native", "Laravel", "Docker", "AWS", "Terraform", "Cypress"],
+    stack: ["Quasar", "Vue.js", "React Native", "Laravel", "Docker", "AWS", "Terraform", "Cypress", "OpenAI API"],
+  },
+  {
+    slug: "pennyperfect",
+    name: "PennyPerfect",
+    category: "SaaS · Bookkeeping",
+    url: "https://app.pennyperfect.ca/",
+    summary:
+      "Paperless bookkeeping application for digitizing business documents, tracking income and expenses, and viewing bookkeeping and accounting reports from a secure dashboard.",
+    highlights: [
+      "Built AI-driven bookkeeping and other accounting work.",
+      "Built Quasar and Vue.js screens for the chart of accounts, income and expense transactions, journal entries, and transaction import and export.",
+      "Built financial reports for the income statement, balance sheet, general ledger, and monthly and daily summaries, backed by the Laravel accounting API.",
+    ],
+    stack: ["Quasar", "Vue.js", "Laravel", "MySQL"],
+  },
+  {
+    slug: "servicedesk",
+    name: "Service Desk",
+    category: "SaaS · Support",
+    url: "https://app.myservicedesk.ca",
+    summary:
+      "Support-ticket platform that connects clients and the team, with ticket streams, email sync, public request forms, email templates, and canned responses.",
+    highlights: [
+      "Integrated AI agents with support tickets through an MCP server, so Cursor can read redacted ticket context and screenshots, prepare a fix, and move the ticket to In Review after approval.",
+      "Built the Quasar and Vue.js ticket workspace for ticket lists, filters, details, comments, attachments, and assignees.",
+      "Brought client requests in through connected email inboxes and public web forms, with replies, acknowledgements, and email templates kept on the ticket.",
+    ],
+    stack: ["Quasar", "Vue.js", "Laravel", "MongoDB", "IMAP", "MCP"],
   },
   {
     slug: "meetnsync",
@@ -20,12 +49,13 @@ export const projects = [
     category: "SaaS · Collaboration",
     url: "https://app.meetnsync.com",
     summary:
-      "Collaboration workspace for planning, meetings, standups, workshops, bookings, release notes, and reports, with each activity tied to its project.",
+      "Online booking and meeting workspace for planning, meetings, standups, workshops, and bookings. Clients book from a shared link, meet on Google Meet or Zoom, and keep tasks, files, and comments with the appointment.",
     highlights: [
-      "Built the Quasar and Vue.js interface for initiatives, meetings, standups, workshops, and bookings.",
-      "Shipped iOS and Android builds with Quasar, backed by the Laravel API.",
+      "Built AI-driven meeting scheduling that aligns availability, bookings, and follow-up in one workspace.",
+      "Built the Quasar and Vue.js interface for meetings, standups, workshops, public booking pages, availability, and paid bookings through bKash, Nagad, Rocket, Upay, or bank transfer.",
+      "Connected Google Meet, Google Calendar, and Zoom for appointment video links, and shipped iOS and Android builds backed by the Laravel API.",
     ],
-    stack: ["Quasar", "Vue.js", "Laravel"],
+    stack: ["Quasar", "Vue.js", "Laravel", "Capacitor", "Google Meet", "Zoom"],
   },
   {
     slug: "prettymart",
@@ -36,14 +66,5 @@ export const projects = [
       "Multi-vendor marketplace for Bangladesh, with admin and vendor dashboards and role-based access.",
     highlights: [],
     stack: ["React", "Next.js", "Redux", "Laravel", "MySQL"],
-  },
-  {
-    slug: "jobsite",
-    name: "Job Site",
-    category: "Hiring Platform",
-    url: "https://jobs.prettymartbd.com/",
-    summary: "Hiring platform where the team posts roles and candidates search and apply.",
-    highlights: [],
-    stack: ["Vue.js", "Vuex", "Laravel", "MySQL"],
   },
 ];

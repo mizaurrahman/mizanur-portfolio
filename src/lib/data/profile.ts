@@ -13,7 +13,7 @@ export const profile = {
   linkedin: "https://www.linkedin.com/in/mizanurrahman1010",
   github: "https://github.com/mizanurrahman1010",
   photo: "/photo.jpg",
-  cv: "/Md_Mizanur_Rahman_CV.pdf?v=20261219c",
+  cv: "/Md_Mizanur_Rahman_CV.pdf?v=20261220a",
   summary:
     "Software Engineer with 5+ years building production web and mobile products in Scrum teams. Strongest on React, Next.js, and Vue.js for the web, Quasar and React Native for mobile, and Laravel REST APIs on the backend.",
   heroLead:
@@ -43,7 +43,7 @@ export const philosophy = [
 
 export const stats = [
   { value: "5+", label: "Years Experience" },
-  { value: "4", label: "Featured Products" },
+  { value: "5", label: "Featured Products" },
   { value: "AWS", label: "Docker & Terraform Ops" },
   { value: "IEEE", label: "TENSYMP Publication" },
 ];

@@ -23,8 +23,8 @@ export default function WorksPage() {
             Mastery.
           </h1>
           <p className="lead">
-            A curated selection of SaaS platforms, marketplaces, and hiring tools shipped with Vue, React, Quasar, and
-            Laravel.
+            A curated selection of SaaS platforms, bookkeeping, support, and marketplace products shipped with Vue,
+            React, Quasar, and Laravel.
           </p>
         </section>
       </Reveal>

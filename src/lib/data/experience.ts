@@ -11,6 +11,8 @@ export const experience = [
       "Deploy and operate SuperCards on AWS with Docker, Terraform, Nginx, S3, and CloudFront.",
       "Use Cursor and AI-assisted workflows for faster delivery, debugging, and reviews; cover critical flows with Cypress.",
       "Deliver in Scrum and partner with backend and QA on Laravel API contracts and release readiness.",
+      "Build production features for PennyPerfect, Service Desk, and Meet N Sync, covering accounting reports, support tickets, and meeting scheduling.",
+      "Connect AI capabilities to product workflows, including OpenAI résumé import and an MCP integration that gives AI agents support-ticket context.",
     ],
   },
   {
@@ -22,6 +24,7 @@ export const experience = [
       "Built product features with React, Next.js, Redux, Vue.js, Laravel, and MySQL, including PrettyMart BD and an internal hiring site.",
       "Stabilized live applications by tracing defects, supporting integrations, and maintaining existing flows.",
       "Worked in Scrum and presented progress in team and management reviews.",
+      "Delivered responsive interfaces for marketplace and hiring workflows and connected them to Laravel APIs.",
     ],
   },
   {
@@ -32,6 +35,7 @@ export const experience = [
     points: [
       "Built and maintained web scraping and data-collection pipelines for structured data delivery.",
       "Collaborated remotely with the team on feature delivery, debugging, and ongoing product improvements.",
+      "Prepared collected data in structured formats and checked pipeline output before delivery.",
     ],
   },
 ];
