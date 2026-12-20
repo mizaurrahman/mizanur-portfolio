@@ -51,11 +51,6 @@ export const education = [
     place: "Thakurgaon Government College, Thakurgaon",
     period: "2012 — 2013",
   },
-  {
-    title: "Secondary School Certificate",
-    place: "River View School, Thakurgaon",
-    period: "2011",
-  },
 ];
 
 export const publications = [
