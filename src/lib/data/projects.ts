@@ -64,7 +64,11 @@ export const projects = [
     url: "https://prettymartbd.com/",
     summary:
       "Multi-vendor marketplace for Bangladesh, with admin and vendor dashboards and role-based access.",
-    highlights: [],
+    highlights: [
+      "Built marketplace features with React, Next.js, and Redux, including PrettyMart BD during the Pretty Group role.",
+      "Delivered responsive marketplace interfaces and connected them to Laravel and MySQL.",
+      "Supported admin and vendor dashboards with role-based access.",
+    ],
     stack: ["React", "Next.js", "Redux", "Laravel", "MySQL"],
   },
 ];

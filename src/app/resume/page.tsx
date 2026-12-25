@@ -4,6 +4,8 @@ import {
   certifications,
   education,
   experience,
+  honors,
+  languages,
   publications,
   skillGroups,
   workingSkills,
@@ -100,6 +102,27 @@ export default function ResumePage() {
                   <article key={item.title}>
                     <h3>{item.title}</h3>
                     <p className="timeline__meta">{item.meta}</p>
+                  </article>
+                ))}
+                {honors.map((item) => (
+                  <article key={item.title}>
+                    <h3>{item.title}</h3>
+                    <p className="timeline__meta">{item.meta}</p>
+                  </article>
+                ))}
+              </div>
+            </section>
+          </Reveal>
+
+          <Reveal>
+            <section className="card">
+              <span className="card__label">04 / Languages</span>
+              <h2 className="section-title">Languages</h2>
+              <div className="compact-list">
+                {languages.map((item) => (
+                  <article key={item.name}>
+                    <h3>{item.name}</h3>
+                    <p className="timeline__meta">{item.level}</p>
                   </article>
                 ))}
               </div>

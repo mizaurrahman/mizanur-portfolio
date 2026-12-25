@@ -13,9 +13,9 @@ export const profile = {
   linkedin: "https://www.linkedin.com/in/md-mizanur-rahman-26496b205",
   github: "https://github.com/mizaurrahman",
   photo: "/photo.jpg",
-  cv: "/Md_Mizanur_Rahman_CV.pdf?v=20261221b",
+  cv: "/Md_Mizanur_Rahman_CV.pdf?v=20261225",
   summary:
-    "Software Engineer with 5+ years building production web and mobile products in Scrum teams. Strongest on React, Next.js, and Vue.js for the web, Quasar and React Native for mobile, and Laravel REST APIs on the backend.",
+    "Software Engineer with 5+ years building production web and mobile products in Scrum teams. Strongest on React, Next.js, and Vue.js for the web, Quasar and React Native for mobile, and Laravel REST APIs on the backend. Also works with AWS deploys, AI model API integrations, and automations.",
   heroLead:
     "I build production web and mobile products that merge clear interfaces with reliable releases.",
   mission:

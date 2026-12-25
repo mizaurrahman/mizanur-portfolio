@@ -107,6 +107,18 @@ export const skillGroups = [
   },
 ];
 
+export const languages = [
+  { name: "Bengali", level: "Native or bilingual" },
+  { name: "English", level: "Professional working" },
+];
+
+export const honors = [
+  {
+    title: "1st Position, UIU CSE Project Showcase",
+    meta: "United International University",
+  },
+];
+
 export const workingSkills = [
   { label: "React / Next.js", value: 88 },
   { label: "Vue.js / Quasar", value: 92 },
