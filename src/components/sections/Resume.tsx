@@ -1,7 +1,7 @@
 import { Icon, type IconName } from "@/components/Icon";
 import { Reveal } from "@/components/Reveal";
 import { SectionHeading } from "@/components/SectionHeading";
-import { education, experience, honors, skillGroups } from "@/lib/data/experience";
+import { education, experience, skillGroups } from "@/lib/data/experience";
 
 const timeline: { icon: IconName; kind: string; period?: string; title: string; meta: string }[] = [
   ...education.map((item) => ({
@@ -10,12 +10,6 @@ const timeline: { icon: IconName; kind: string; period?: string; title: string; 
     period: item.period,
     title: item.title,
     meta: item.place,
-  })),
-  ...honors.map((item) => ({
-    icon: "award" as const,
-    kind: "Award",
-    title: item.title,
-    meta: item.meta,
   })),
 ];
 
