@@ -2,7 +2,7 @@ import Link from "next/link";
 import { SocialLinks } from "@/components/SocialLinks";
 import { navItems } from "@/lib/data/nav";
 import { profile } from "@/lib/data/profile";
-import { services } from "@/lib/data/services";
+import { projects } from "@/lib/data/projects";
 
 export function SiteFooter() {
   return (
@@ -26,11 +26,11 @@ export function SiteFooter() {
           </ul>
         </div>
         <div>
-          <h3>Services</h3>
+          <h3>Projects</h3>
           <ul>
-            {services.map((service) => (
-              <li key={service.slug}>
-                <Link href={`/services/${service.slug}/`}>{service.title}</Link>
+            {projects.map((project) => (
+              <li key={project.slug}>
+                <Link href={`/works/${project.slug}/`}>{project.name}</Link>
               </li>
             ))}
           </ul>

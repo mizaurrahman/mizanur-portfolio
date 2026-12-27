@@ -3,7 +3,6 @@ import { Icon, type IconName } from "@/components/Icon";
 import { Reveal } from "@/components/Reveal";
 import { SectionHeading } from "@/components/SectionHeading";
 import { SocialLinks } from "@/components/SocialLinks";
-import { workingSkills } from "@/lib/data/experience";
 import { profile, stats } from "@/lib/data/profile";
 
 const details: { icon: IconName; label: string; value: string; href?: string }[] = [
@@ -66,22 +65,6 @@ export function About() {
                 </Reveal>
               ))}
             </div>
-
-            <Reveal className="skills">
-              <span className="tag">Core Skills</span>
-              <h3 className="subheading">Technical Proficiency</h3>
-              {workingSkills.map((skill) => (
-                <div key={skill.label} className="skill">
-                  <div className="skill__label">
-                    <span>{skill.label}</span>
-                    <span>{skill.value}%</span>
-                  </div>
-                  <div className="skill__track">
-                    <div className="skill__bar" style={{ "--value": `${skill.value}%` } as React.CSSProperties} />
-                  </div>
-                </div>
-              ))}
-            </Reveal>
           </div>
         </div>
       </div>

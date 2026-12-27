@@ -33,12 +33,19 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" suppressHydrationWarning>
+      <head>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `(function(){var t=null;try{t=localStorage.getItem('theme')}catch(e){}var d=t==='dark'||(t!=='light'&&window.matchMedia('(prefers-color-scheme: dark)').matches);var r=document.documentElement;r.setAttribute('data-theme',d?'dark':'light');r.setAttribute('data-theme-mode',t==='dark'||t==='light'?t:'system')})();`,
+          }}
+        />
+      </head>
       <body
         className={`${roboto.variable} ${mulish.variable} ${raleway.variable}`}
         suppressHydrationWarning
       >
         <noscript>
-          <style>{".reveal{opacity:1;transform:none}.skill__bar{width:var(--value)}"}</style>
+          <style>{".reveal{opacity:1;transform:none}"}</style>
         </noscript>
         <SiteShell>{children}</SiteShell>
       </body>

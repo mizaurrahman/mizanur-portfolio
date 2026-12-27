@@ -5,14 +5,9 @@ export const experience = [
     place: "Gulshan, Dhaka · Web and Mobile",
     title: "Software Engineer",
     points: [
-      "Integrate AI model APIs and build automations that connect those models to product and internal workflows.",
-      "Own production UI delivery in React, Vue.js, and Quasar, from screen design through Laravel REST API integration.",
-      "Ship mobile apps with Quasar and React Native, keeping shared UI patterns aligned with the web product.",
+      "Integrate AI model APIs and build automations, including OpenAI résumé import and an MCP integration that gives AI agents support-ticket context.",
+      "Work on Laravel REST APIs and backend integrations for SuperCards, PennyPerfect, Service Desk, and Meet N Sync.",
       "Deploy and operate SuperCards on AWS with Docker, Terraform, Nginx, S3, and CloudFront.",
-      "Use Cursor and AI-assisted workflows for faster delivery, debugging, and reviews; cover critical flows with Cypress.",
-      "Deliver in Scrum and partner with backend and QA on Laravel API contracts and release readiness.",
-      "Build production features for PennyPerfect, Service Desk, and Meet N Sync, covering accounting reports, support tickets, and meeting scheduling.",
-      "Connect AI capabilities to product workflows, including OpenAI résumé import and an MCP integration that gives AI agents support-ticket context.",
     ],
   },
   {
@@ -117,13 +112,4 @@ export const honors = [
     title: "1st Position, UIU CSE Project Showcase",
     meta: "United International University",
   },
-];
-
-export const workingSkills = [
-  { label: "React / Next.js", value: 88 },
-  { label: "Vue.js / Quasar", value: 92 },
-  { label: "Laravel / REST APIs", value: 85 },
-  { label: "React Native / Mobile", value: 80 },
-  { label: "Cypress / TDD", value: 78 },
-  { label: "AWS / Docker / Kubernetes", value: 82 },
 ];

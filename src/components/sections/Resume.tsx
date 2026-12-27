@@ -49,6 +49,27 @@ export function Resume() {
           title="Resume"
           subtitle="My professional experience, education, and the tools I use to build and ship products."
         />
+        <Reveal className="resume__head">
+          <span className="badge">Skills</span>
+          <h3 className="subheading">Technical Skills</h3>
+        </Reveal>
+        <div className="skill-groups">
+          {skillGroups.map((group) => (
+            <Reveal key={group.title} className="skill-group">
+              <h4>{group.title}</h4>
+              <p className="muted">{group.items}</p>
+            </Reveal>
+          ))}
+          <Reveal className="skill-group">
+            <h4>Languages</h4>
+            {languages.map((language) => (
+              <p key={language.name} className="muted">
+                {language.name}: {language.level}
+              </p>
+            ))}
+          </Reveal>
+        </div>
+
         <div className="resume">
           <div>
             <Reveal className="resume__head">
@@ -112,27 +133,6 @@ export function Resume() {
               ))}
             </div>
           </div>
-        </div>
-
-        <Reveal className="resume__head resume__head--spaced">
-          <span className="badge">Skills</span>
-          <h3 className="subheading">Technical Skills</h3>
-        </Reveal>
-        <div className="skill-groups">
-          {skillGroups.map((group) => (
-            <Reveal key={group.title} className="skill-group">
-              <h4>{group.title}</h4>
-              <p className="muted">{group.items}</p>
-            </Reveal>
-          ))}
-          <Reveal className="skill-group">
-            <h4>Languages</h4>
-            {languages.map((language) => (
-              <p key={language.name} className="muted">
-                {language.name}: {language.level}
-              </p>
-            ))}
-          </Reveal>
         </div>
       </div>
     </section>

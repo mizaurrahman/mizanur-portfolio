@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { Icon } from "@/components/Icon";
+import { ThemeToggle } from "@/components/ThemeToggle";
 import { navItems } from "@/lib/data/nav";
 import { profile } from "@/lib/data/profile";
 
@@ -43,13 +44,7 @@ export function SiteHeader() {
     return () => window.removeEventListener("keydown", onKey);
   }, [open]);
 
-  const current = isHome
-    ? active
-    : pathname.startsWith("/services")
-      ? "services"
-      : pathname.startsWith("/works")
-        ? "portfolio"
-        : "";
+  const current = isHome ? active : pathname.startsWith("/works") ? "portfolio" : "";
 
   return (
     <header className={`header ${scrolled || !isHome || open ? "header--solid" : ""}`}>
@@ -75,6 +70,7 @@ export function SiteHeader() {
               </Link>
             );
           })}
+          <ThemeToggle />
           <a className="btn btn--accent btn--pill nav__cta" href={profile.cv} download>
             Download CV
           </a>
