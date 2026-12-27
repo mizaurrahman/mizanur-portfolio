@@ -1,37 +1,15 @@
 import { Icon, type IconName } from "@/components/Icon";
 import { Reveal } from "@/components/Reveal";
 import { SectionHeading } from "@/components/SectionHeading";
-import {
-  certifications,
-  education,
-  experience,
-  honors,
-  languages,
-  publications,
-  skillGroups,
-} from "@/lib/data/experience";
+import { education, experience, honors, skillGroups } from "@/lib/data/experience";
 
-const timeline: { icon: IconName; kind: string; period?: string; title: string; meta: string; href?: string }[] = [
+const timeline: { icon: IconName; kind: string; period?: string; title: string; meta: string }[] = [
   ...education.map((item) => ({
     icon: "cap" as const,
     kind: "Education",
     period: item.period,
     title: item.title,
     meta: item.place,
-  })),
-  ...publications.map((item) => ({
-    icon: "book" as const,
-    kind: "Publication",
-    period: "2020",
-    title: item.title,
-    meta: item.meta,
-    href: item.href,
-  })),
-  ...certifications.map((item) => ({
-    icon: "badge" as const,
-    kind: "Certification",
-    title: item.title,
-    meta: item.meta,
   })),
   ...honors.map((item) => ({
     icon: "award" as const,
@@ -110,28 +88,12 @@ export function Resume() {
                       {item.period ? <span className="tag">{item.period}</span> : <span />}
                       <span className="timeline__kind">{item.kind}</span>
                     </div>
-                    <h4>
-                      {item.href ? (
-                        <a href={item.href} target="_blank" rel="noopener noreferrer">
-                          {item.title}
-                        </a>
-                      ) : (
-                        item.title
-                      )}
-                    </h4>
+                    <h4>{item.title}</h4>
                     <p className="muted">{item.meta}</p>
                   </div>
                 </Reveal>
               ))}
             </div>
-            <Reveal className="skill-group languages">
-              <h4>Languages</h4>
-              {languages.map((language) => (
-                <p key={language.name} className="muted">
-                  {language.name}: {language.level}
-                </p>
-              ))}
-            </Reveal>
           </div>
         </div>
       </div>

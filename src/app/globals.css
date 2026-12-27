@@ -747,10 +747,6 @@ img {
   margin: 0;
 }
 
-.timeline__card h4 a:hover {
-  color: var(--accent);
-}
-
 .timeline__meta {
   display: flex;
   align-items: center;
@@ -770,10 +766,6 @@ img {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 18px;
-}
-
-.languages {
-  margin: 24px 0 0 60px;
 }
 
 @media (max-width: 1024px) {
