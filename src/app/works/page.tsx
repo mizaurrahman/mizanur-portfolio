@@ -4,5 +4,5 @@ import { Redirect } from "@/components/Redirect";
 export const metadata: Metadata = { robots: { index: false } };
 
 export default function WorksPage() {
-  return <Redirect to="/#portfolio" label="Portfolio" />;
+  return <Redirect to="/#projects" label="Projects" />;
 }

@@ -29,7 +29,7 @@ export default async function ProjectPage({ params }: Props) {
     <main className="page">
       <div className="container">
         <nav className="crumbs" aria-label="Breadcrumb">
-          <Link href="/">Home</Link> / <Link href="/#portfolio">Portfolio</Link> / <span>{project.name}</span>
+          <Link href="/">Home</Link> / <Link href="/#projects">Projects</Link> / <span>{project.name}</span>
         </nav>
         <div className="detail-page">
           <aside className="detail-page__side">

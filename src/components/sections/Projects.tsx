@@ -8,15 +8,15 @@ import { Reveal } from "@/components/Reveal";
 import { SectionHeading } from "@/components/SectionHeading";
 import { projectFilters, projects } from "@/lib/data/projects";
 
-export function Portfolio() {
+export function Projects() {
   const [filter, setFilter] = useState("All");
   const visible = filter === "All" ? projects : projects.filter((project) => project.filters.includes(filter));
 
   return (
-    <section id="portfolio" className="section">
+    <section id="projects" className="section">
       <div className="container">
         <SectionHeading
-          title="Portfolio"
+          title="Projects"
           subtitle="Production SaaS platforms and marketplace products I have worked on."
         />
         <Reveal className="filters">

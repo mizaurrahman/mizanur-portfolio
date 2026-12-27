@@ -1,7 +1,7 @@
 import { About } from "@/components/sections/About";
 import { Contact } from "@/components/sections/Contact";
 import { Hero } from "@/components/sections/Hero";
-import { Portfolio } from "@/components/sections/Portfolio";
+import { Projects } from "@/components/sections/Projects";
 import { Resume } from "@/components/sections/Resume";
 
 export default function HomePage() {
@@ -10,7 +10,7 @@ export default function HomePage() {
       <Hero />
       <About />
       <Resume />
-      <Portfolio />
+      <Projects />
       <Contact />
     </main>
   );

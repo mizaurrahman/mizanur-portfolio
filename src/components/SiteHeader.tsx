@@ -44,7 +44,7 @@ export function SiteHeader() {
     return () => window.removeEventListener("keydown", onKey);
   }, [open]);
 
-  const current = isHome ? active : pathname.startsWith("/works") ? "portfolio" : "";
+  const current = isHome ? active : pathname.startsWith("/works") ? "projects" : "";
 
   return (
     <header className={`header ${scrolled || !isHome || open ? "header--solid" : ""}`}>

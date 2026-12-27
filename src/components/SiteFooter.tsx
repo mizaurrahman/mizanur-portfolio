@@ -26,7 +26,7 @@ export function SiteFooter() {
           </ul>
         </div>
         <div>
-          <h3>Projects</h3>
+          <h3>Featured Work</h3>
           <ul>
             {projects.map((project) => (
               <li key={project.slug}>
