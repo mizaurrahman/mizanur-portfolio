@@ -50,8 +50,8 @@ export const stats = [
 ];
 
 export const focusAreas = [
-  { icon: "layout", title: "Frontend", body: "React, Next.js, Vue.js, and Quasar interfaces." },
   { icon: "server", title: "Backend", body: "Laravel and Node.js REST APIs with SQL and NoSQL databases." },
+  { icon: "layout", title: "Frontend", body: "React, Next.js, Vue.js, and Quasar interfaces." },
   { icon: "spark", title: "AI and Automation", body: "OpenAI and MCP integrations and workflow automations." },
   { icon: "cloud", title: "Cloud and DevOps", body: "AWS deployments with Docker, Terraform, and CI/CD." },
 ] as const;
