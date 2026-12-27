@@ -17,13 +17,13 @@
   }
   h1, h2, h3, p { margin: 0; }
   a { color: #1a4f8b; text-decoration: none; }
-  .block { margin-top: 13px; }
-  .page2 { break-before: page; page-break-before: always; font-size: 9.6pt; line-height: 1.38; }
-  .page2 .block { margin-top: 22px; }
-  .page2 .proj + .proj { margin-top: 16px; }
-  .page2 .edu + .edu { margin-top: 6px; }
-  .page2 li { margin: 2px 0; }
-  .page2 .refs p { font-size: 9.4pt; }
+  .block { margin-top: 18px; }
+  .page2 { break-before: page; page-break-before: always; line-height: 1.32; }
+  .page2 .block { margin-top: 16px; }
+  .page2 > .block:first-child { margin-top: 0; }
+  .page2 .proj + .proj { margin-top: 12px; }
+  .page2 .edu + .edu { margin-top: 5px; }
+  .page2 li { margin: 1.5px 0; }
   .keep, .proj, .edu, .pub, .cert, .refs, .job {
     break-inside: avoid;
     page-break-inside: avoid;
@@ -80,9 +80,9 @@
   .skills { width: 100%; border-collapse: collapse; }
   .skills td { vertical-align: top; padding: 1.5px 0; }
   .skills .k { width: 88px; color: #10233f; font-weight: 700; padding-right: 10px; white-space: nowrap; }
-  .job { padding-bottom: 6px; border-bottom: 1px solid #e6ebf2; }
+  .job { padding-bottom: 9px; border-bottom: 1px solid #e6ebf2; }
   .job:last-child { padding-bottom: 0; border-bottom: none; }
-  .job + .job { margin-top: 6px; }
+  .job + .job { margin-top: 9px; }
   .job-title-row, .row {
     display: flex;
     justify-content: space-between;
@@ -182,8 +182,13 @@
       <div class="job-meta">Feb 2022 – Present · 4 yrs 11 mos</div>
       <div class="job-meta">Gulshan, Dhaka, Bangladesh · On-site</div>
       <ul>
-        <li>Build Laravel REST APIs and AI integrations, including OpenAI résumé import and MCP support-ticket context.</li>
+        <li>Build Laravel REST APIs and backend integrations for SuperCards, PennyPerfect, Service Desk, and Meet N Sync.</li>
+        <li>Integrate AI model APIs and build automations, including OpenAI résumé import and MCP support-ticket context.</li>
+        <li>Deliver production web interfaces in React, Vue.js, and Quasar.</li>
+        <li>Ship mobile apps with Quasar and React Native on the same APIs as the web products.</li>
         <li>Deploy and operate SuperCards on AWS with Docker, Terraform, Nginx, S3, and CloudFront.</li>
+        <li>Use Cursor and AI-assisted workflows for faster delivery, debugging, and code reviews.</li>
+        <li>Cover critical user flows with Cypress and work with QA on release readiness.</li>
       </ul>
     </div>
     <div class="job">
@@ -192,7 +197,9 @@
       <div class="job-meta">Jun 2021 – Jan 2022 · 8 mos</div>
       <div class="job-meta">Gulshan, Dhaka, Bangladesh</div>
       <ul>
-        <li>Built and maintained marketplace and hiring features with React, Next.js, Vue.js, Laravel, and MySQL.</li>
+        <li>Built marketplace and hiring features with React, Next.js, Vue.js, Laravel, and MySQL.</li>
+        <li>Delivered responsive interfaces and connected them to Laravel APIs.</li>
+        <li>Stabilized live applications by fixing defects and supporting integrations in a Scrum team.</li>
       </ul>
     </div>
     <div class="job">
@@ -202,10 +209,12 @@
       <div class="job-meta">Lithuania</div>
       <ul>
         <li>Built and maintained web scraping pipelines that delivered validated, structured data.</li>
+        <li>Worked remotely with the team on feature delivery, debugging, and product improvements.</li>
       </ul>
     </div>
   </div>
 
+<div class="page2">
   <div class="block">
     <h2>Selected Projects</h2>
     <div class="proj">
@@ -218,9 +227,6 @@
       </ul>
       <p class="stack"><b>Stack:</b> Quasar, Vue.js, React Native, Laravel, Docker, AWS, Terraform, Cypress, OpenAI API · <a href="https://app.supercards.ca">app.supercards.ca</a></p>
     </div>
-  </div>
-<div class="page2">
-  <div>
     <div class="proj">
       <div class="row"><h3>PennyPerfect</h3><div class="dates">SaaS</div></div>
       <p>Paperless bookkeeping application for digitizing business documents, tracking income and expenses, and viewing bookkeeping and accounting reports from a secure dashboard.</p>
