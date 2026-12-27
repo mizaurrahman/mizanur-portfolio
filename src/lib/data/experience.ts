@@ -66,38 +66,34 @@ export const certifications = [
 export const skillGroups = [
   {
     title: "Frontend",
-    items: "React, Next.js, Redux, Vue.js, Quasar, Vuex, JavaScript (ES6+), HTML5, CSS3, Bootstrap 5",
-  },
-  {
-    title: "Mobile",
-    items: "Quasar, React Native, Flutter, Capacitor, iOS, Android",
-  },
-  {
-    title: "Testing",
-    items: "Cypress, Test-Driven Development (TDD)",
+    items: "React, Next.js, JavaScript (ES6+), Redux, Vue.js, Quasar, Vuex, HTML5, CSS3, Bootstrap 5",
   },
   {
     title: "Backend",
-    items: "PHP, Laravel, Blade, REST APIs, Node.js, Express.js, NestJS, Python, FastAPI, SQLAlchemy, Alembic, JWT, Java, Spring Boot",
+    items: "Laravel, PHP, Node.js, Express.js, NestJS, REST APIs, JWT, Python, FastAPI, SQLAlchemy, Alembic, Java, Spring Boot, Blade",
   },
   {
-    title: "Databases",
-    items: "MySQL, PostgreSQL, MongoDB, Redis, Kafka, SQLite, Firebase, RabbitMQ",
+    title: "AI and Automation",
+    items: "AI Model API Integrations, Automations, Local LLM Integration, AI-Assisted Development, AI Code Review, Cursor, OpenClaw, Paperclip",
   },
   {
-    title: "DevOps",
-    items: "AWS (EC2, S3, CloudFront, Route53), Docker, Kubernetes, Terraform, Nginx, CI/CD Redeploy",
+    title: "Databases and Messaging",
+    items: "PostgreSQL, MySQL, MongoDB, Redis, Kafka, RabbitMQ, Firebase, SQLite",
   },
   {
-    title: "AI and Development",
-    items: "Cursor, AI-Assisted Development, AI Model API Integrations, Automations, AI Code Review, Local LLM Integration, Paperclip, OpenClaw",
+    title: "Cloud and DevOps",
+    items: "AWS (EC2, S3, CloudFront, Route53), Docker, Kubernetes, CI/CD, Terraform, Nginx",
   },
   {
-    title: "Practices",
-    items: "Git, Agile, Scrum, SDLC, SOLID, UML",
+    title: "Mobile",
+    items: "React Native, Quasar, Flutter, Capacitor, iOS, Android",
   },
   {
-    title: "Tools and IDEs",
+    title: "Testing and Practices",
+    items: "Cypress, Test-Driven Development (TDD), Git, Agile, Scrum, SDLC, SOLID, UML",
+  },
+  {
+    title: "Tools",
     items: "Cursor, VS Code, IntelliJ IDEA, PyCharm, Jira, Trello, Shopify",
   },
 ];

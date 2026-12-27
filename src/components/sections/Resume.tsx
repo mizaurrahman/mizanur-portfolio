@@ -60,14 +60,6 @@ export function Resume() {
               <p className="muted">{group.items}</p>
             </Reveal>
           ))}
-          <Reveal className="skill-group">
-            <h4>Languages</h4>
-            {languages.map((language) => (
-              <p key={language.name} className="muted">
-                {language.name}: {language.level}
-              </p>
-            ))}
-          </Reveal>
         </div>
 
         <div className="resume">
@@ -132,6 +124,14 @@ export function Resume() {
                 </Reveal>
               ))}
             </div>
+            <Reveal className="skill-group languages">
+              <h4>Languages</h4>
+              {languages.map((language) => (
+                <p key={language.name} className="muted">
+                  {language.name}: {language.level}
+                </p>
+              ))}
+            </Reveal>
           </div>
         </div>
       </div>

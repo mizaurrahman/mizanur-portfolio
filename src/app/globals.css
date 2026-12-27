@@ -768,8 +768,24 @@ img {
 
 .skill-groups {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 18px;
+}
+
+.languages {
+  margin: 24px 0 0 60px;
+}
+
+@media (max-width: 1024px) {
+  .skill-groups {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .skill-groups {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
 
 .skill-group {
