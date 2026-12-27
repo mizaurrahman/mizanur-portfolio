@@ -3,7 +3,7 @@ import { Icon, type IconName } from "@/components/Icon";
 import { Reveal } from "@/components/Reveal";
 import { SectionHeading } from "@/components/SectionHeading";
 import { SocialLinks } from "@/components/SocialLinks";
-import { profile, stats } from "@/lib/data/profile";
+import { focusAreas, profile, stats } from "@/lib/data/profile";
 
 const details: { icon: IconName; label: string; value: string; href?: string }[] = [
   { icon: "briefcase", label: "Experience", value: "5+ Years" },
@@ -49,10 +49,24 @@ export function About() {
           <div className="about__body">
             <Reveal>
               <span className="tag">About Me</span>
-              <h3 className="subheading">Clear interfaces, reliable releases</h3>
+              <h3 className="subheading">Full-stack engineering with AI built in</h3>
               <p>{profile.summary}</p>
               <p>{profile.heroLead}</p>
             </Reveal>
+
+            <div className="focus">
+              {focusAreas.map((area) => (
+                <Reveal key={area.title} className="focus__item">
+                  <span className="icon-box icon-box--sm">
+                    <Icon name={area.icon} />
+                  </span>
+                  <div>
+                    <h4>{area.title}</h4>
+                    <p className="muted">{area.body}</p>
+                  </div>
+                </Reveal>
+              ))}
+            </div>
 
             <div className="details">
               {details.map((item) => (

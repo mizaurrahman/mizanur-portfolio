@@ -17,9 +17,9 @@ export const profile = {
   roles: ["Software Engineer", "Web Developer", "Mobile App Developer", "AI Integration Engineer"],
   cv: "/Md_Mizanur_Rahman_CV.pdf?v=20261225b",
   summary:
-    "Software Engineer with 5+ years building production web and mobile products in Scrum teams. Strongest on React, Next.js, and Vue.js for the web, Quasar and React Native for mobile, and Laravel REST APIs on the backend. Also works with AWS deploys, AI model API integrations, and automations.",
+    "Software Engineer with 5+ years of experience building production web and mobile products. I work across the stack with React, Next.js, and Vue.js on the frontend and Laravel and Node.js on the backend, and I integrate AI models into real product workflows.",
   heroLead:
-    "I build production web and mobile products that merge clear interfaces with reliable releases.",
+    "At Proficient Information Systems, I build AI integrations and automations, work on Laravel REST APIs, and deploy and operate SuperCards on AWS with Docker and Terraform. I've also delivered features for PennyPerfect, Service Desk, and Meet N Sync.",
   mission:
     "Clear interfaces, reliable releases, and code that is easy for the next engineer to maintain.",
 };
@@ -46,9 +46,16 @@ export const philosophy = [
 export const stats = [
   { value: "5+", label: "Years Experience" },
   { value: "5", label: "Featured Products" },
+  { value: "AI", label: "Integrations & Automation" },
   { value: "AWS", label: "Docker & Terraform Ops" },
-  { value: "IEEE", label: "TENSYMP Publication" },
 ];
+
+export const focusAreas = [
+  { icon: "layout", title: "Frontend", body: "React, Next.js, Vue.js, and Quasar interfaces." },
+  { icon: "server", title: "Backend", body: "Laravel and Node.js REST APIs with SQL and NoSQL databases." },
+  { icon: "spark", title: "AI and Automation", body: "OpenAI and MCP integrations and workflow automations." },
+  { icon: "cloud", title: "Cloud and DevOps", body: "AWS deployments with Docker, Terraform, and CI/CD." },
+] as const;
 
 export const mastery = [
   "React / Next.js",
