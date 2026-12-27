@@ -1,7 +1,6 @@
 export const profile = {
   brand: "Mizanur.",
   name: "Md. Mizanur Rahman",
-  shortName: "Mizanur Rahman",
   role: "Software Engineer",
   tagline: "Available for production builds",
   location: "Adabor, Dhaka 1207, Bangladesh",
@@ -15,7 +14,7 @@ export const profile = {
   photo: "/photo.jpg",
   heroImage: "/hero.jpg",
   roles: ["Software Engineer", "Web Developer", "Mobile App Developer", "AI Integration Engineer"],
-  cv: "/Md_Mizanur_Rahman_CV.pdf?v=20261228b",
+  cv: "/Md_Mizanur_Rahman_CV.pdf?v=20261228c",
   summary:
     "Software Engineer with 5+ years of experience building production web and mobile products. I work across the stack with React, Next.js, and Vue.js on the frontend and Laravel and Node.js on the backend, and I integrate AI models into real product workflows.",
   heroLead:

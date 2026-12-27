@@ -26,7 +26,7 @@ function useTyped(text: string) {
 }
 
 export function Hero() {
-  const typed = useTyped(profile.shortName);
+  const typed = useTyped(profile.name);
 
   return (
     <section id="hero" className="hero">
@@ -40,11 +40,11 @@ export function Hero() {
       />
       <div className="container hero__content">
         <h1>
-          <span className="sr-only">Hi, I&apos;m {profile.shortName}</span>
+          <span className="sr-only">Hi, I&apos;m {profile.name}</span>
           <span aria-hidden="true">
             Hi, I&apos;m{" "}
             <span className="hero__name">
-              <span className="hero__name-ghost">{profile.shortName}</span>
+              <span className="hero__name-ghost">{profile.name}</span>
               <span className="hero__typed">{typed}</span>
             </span>
           </span>

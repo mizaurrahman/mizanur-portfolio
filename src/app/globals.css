@@ -392,7 +392,7 @@ img {
 
 .hero h1 {
   color: #fff;
-  font-size: clamp(2.2rem, 5vw, 3.6rem);
+  font-size: min(clamp(2.2rem, 5vw, 3.6rem), calc((100vw - 48px) / 10.6));
 }
 
 .hero__name {
