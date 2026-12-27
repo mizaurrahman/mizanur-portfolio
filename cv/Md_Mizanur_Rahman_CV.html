@@ -4,10 +4,19 @@
 <meta charset="utf-8" />
 <title>Md. Mizanur Rahman — Software Engineer</title>
 <style>
-  @page { size: A4; margin: 0.7in; }
+  @page { size: A4; margin: 0; }
   * { box-sizing: border-box; }
   html, body { margin: 0; padding: 0; }
-  @media screen { body { padding: 0.7in; max-width: 210mm; margin: 0 auto; } }
+  .page {
+    width: 210mm;
+    height: 296.5mm;
+    margin: 0 auto;
+    padding: 0.7in;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .page > * { flex-shrink: 0; }
   body {
     font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
     color: #1c2430;
@@ -17,10 +26,7 @@
   }
   h1, h2, h3, p { margin: 0; }
   a { color: #1a4f8b; text-decoration: none; }
-  .block { margin-top: 18px; }
   .page2 { break-before: page; page-break-before: always; line-height: 1.32; }
-  .page2 .block { margin-top: 14px; }
-  .page2 > .block:first-child { margin-top: 0; }
   .page2 .proj + .proj { margin-top: 12px; }
   .page2 .edu + .edu { margin-top: 5px; }
   .page2 li { margin: 1.5px 0; }
@@ -78,11 +84,11 @@
   }
   .summary { color: #243041; }
   .skills { width: 100%; border-collapse: collapse; }
-  .skills td { vertical-align: top; padding: 1.5px 0; }
+  .skills td { vertical-align: top; padding: 2.5px 0; }
   .skills .k { width: 88px; color: #10233f; font-weight: 700; padding-right: 10px; white-space: nowrap; }
-  .job { padding-bottom: 9px; border-bottom: 1px solid #e6ebf2; }
+  .job { padding-bottom: 11px; border-bottom: 1px solid #e6ebf2; }
   .job:last-child { padding-bottom: 0; border-bottom: none; }
-  .job + .job { margin-top: 9px; }
+  .job + .job { margin-top: 11px; }
   .job-title-row, .row {
     display: flex;
     justify-content: space-between;
@@ -105,7 +111,7 @@
   ul { margin: 2px 0 0; padding-left: 15px; }
   li { margin: 0.8px 0; }
   .job ul { margin-top: 4px; list-style: none; padding-left: 0; }
-  .job li { position: relative; padding-left: 13px; }
+  .job li { position: relative; padding-left: 13px; margin: 2px 0; }
   .job li::before {
     content: "★";
     position: absolute;
@@ -130,6 +136,7 @@
 </style>
 </head>
 <body>
+<div class="page">
   <header>
     <div>
       <h1>Md. Mizanur Rahman</h1>
@@ -214,7 +221,8 @@
     </div>
   </div>
 
-<div class="page2">
+</div>
+<div class="page page2">
   <div class="block">
     <h2>Selected Projects</h2>
     <div class="proj">
