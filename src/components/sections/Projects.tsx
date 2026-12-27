@@ -52,15 +52,28 @@ export function Projects() {
                     </span>
                   ))}
                 </div>
-                <a
-                  className="project__live"
-                  href={project.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label={`${project.name} live demo`}
-                >
-                  Live <Icon name="external" size={14} />
-                </a>
+                <div className="project__links">
+                  <a
+                    className="project__live"
+                    href={project.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`${project.name} live demo`}
+                  >
+                    Live <Icon name="external" size={14} />
+                  </a>
+                  {project.playStoreUrl && (
+                    <a
+                      className="project__live"
+                      href={project.playStoreUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`${project.name} on Google Play`}
+                    >
+                      Google Play <Icon name="external" size={14} />
+                    </a>
+                  )}
+                </div>
               </div>
             </article>
           ))}

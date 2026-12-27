@@ -5,8 +5,7 @@ export const experience = [
     place: "Gulshan, Dhaka · Web and Mobile",
     title: "Software Engineer",
     points: [
-      "Integrate AI model APIs and build automations, including OpenAI résumé import and an MCP integration that gives AI agents support-ticket context.",
-      "Work on Laravel REST APIs and backend integrations for SuperCards, PennyPerfect, Service Desk, and Meet N Sync.",
+      "Build Laravel REST APIs and AI integrations, including OpenAI résumé import and MCP support-ticket context.",
       "Deploy and operate SuperCards on AWS with Docker, Terraform, Nginx, S3, and CloudFront.",
     ],
   },
@@ -16,10 +15,7 @@ export const experience = [
     place: "Gulshan, Dhaka, Bangladesh",
     title: "Software Developer",
     points: [
-      "Built product features with React, Next.js, Redux, Vue.js, Laravel, and MySQL, including PrettyMart BD and an internal hiring site.",
-      "Stabilized live applications by tracing defects, supporting integrations, and maintaining existing flows.",
-      "Worked in Scrum and presented progress in team and management reviews.",
-      "Delivered responsive interfaces for marketplace and hiring workflows and connected them to Laravel APIs.",
+      "Built and maintained marketplace and hiring features with React, Next.js, Vue.js, Laravel, and MySQL.",
     ],
   },
   {
@@ -28,9 +24,7 @@ export const experience = [
     place: "Lithuania · Part-time",
     title: "Software Developer",
     points: [
-      "Built and maintained web scraping and data-collection pipelines for structured data delivery.",
-      "Collaborated remotely with the team on feature delivery, debugging, and ongoing product improvements.",
-      "Prepared collected data in structured formats and checked pipeline output before delivery.",
+      "Built and maintained web scraping pipelines that delivered validated, structured data.",
     ],
   },
 ];
@@ -65,20 +59,20 @@ export const certifications = [
 
 export const skillGroups = [
   {
-    title: "Frontend",
-    items: "React, Next.js, JavaScript (ES6+), Redux, Vue.js, Quasar, Vuex, HTML5, CSS3, Bootstrap 5",
-  },
-  {
     title: "Backend",
-    items: "Laravel, PHP, Node.js, Express.js, NestJS, REST APIs, JWT, Python, FastAPI, SQLAlchemy, Alembic, Java, Spring Boot, Blade",
+    items: "Laravel, PHP, Node.js, Express.js, NestJS, REST APIs, Microservices, JWT, Python, FastAPI, SQLAlchemy, Alembic, Java, Spring Boot, Blade",
   },
   {
-    title: "AI and Automation",
-    items: "AI Model API Integrations, Automations, Local LLM Integration, AI-Assisted Development, AI Code Review, Cursor, OpenClaw, Paperclip",
+    title: "Frontend",
+    items: "React, Next.js, JavaScript (ES6+), Redux, Vue.js, Quasar, Vuex, Micro Frontends, HTML5, CSS3, Bootstrap 5",
   },
   {
     title: "Databases and Messaging",
     items: "PostgreSQL, MySQL, MongoDB, Redis, Kafka, RabbitMQ, Firebase, SQLite",
+  },
+  {
+    title: "AI and Automation",
+    items: "AI Model API Integrations, Automations, Local LLM Integration, AI-Assisted Development, AI Code Review, Cursor, OpenClaw, Paperclip",
   },
   {
     title: "Cloud and DevOps",

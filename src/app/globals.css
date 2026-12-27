@@ -1031,8 +1031,17 @@ img {
   margin-top: 14px;
 }
 
+.project__links {
+  display: flex;
+  flex-shrink: 0;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 6px 12px;
+}
+
 .project__live {
   display: inline-flex;
+  white-space: nowrap;
   align-items: center;
   gap: 4px;
   color: var(--muted);

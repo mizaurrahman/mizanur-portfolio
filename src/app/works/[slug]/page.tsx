@@ -39,6 +39,11 @@ export default async function ProjectPage({ params }: Props) {
             <a className="btn btn--accent" href={project.url} target="_blank" rel="noopener noreferrer">
               Live Demo <Icon name="external" size={16} />
             </a>
+            {project.playStoreUrl && (
+              <a className="btn btn--soft" href={project.playStoreUrl} target="_blank" rel="noopener noreferrer">
+                Google Play <Icon name="external" size={16} />
+              </a>
+            )}
             <ul className="side-links">
               {projects.map((item) => (
                 <li key={item.slug}>

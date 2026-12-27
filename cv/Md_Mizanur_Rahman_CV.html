@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Md. Mizanur Rahman — Software Engineer</title>
+<style>
+  @page { size: A4; margin: 0.7in; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  @media screen { body { padding: 0.7in; max-width: 210mm; margin: 0 auto; } }
+  body {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    color: #1c2430;
+    font-size: 9.2pt;
+    line-height: 1.28;
+    background: #fff;
+  }
+  h1, h2, h3, p { margin: 0; }
+  a { color: #1a4f8b; text-decoration: none; }
+  .block { margin-top: 13px; }
+  .page2 { break-before: page; page-break-before: always; font-size: 9.6pt; line-height: 1.38; }
+  .page2 .block { margin-top: 22px; }
+  .page2 .proj + .proj { margin-top: 16px; }
+  .page2 .edu + .edu { margin-top: 6px; }
+  .page2 li { margin: 2px 0; }
+  .page2 .refs p { font-size: 9.4pt; }
+  .keep, .proj, .edu, .pub, .cert, .refs, .job {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 18px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid #e4ebf3;
+  }
+  h1 {
+    font-size: 18pt;
+    letter-spacing: -0.35px;
+    color: #10233f;
+    font-weight: 700;
+    line-height: 1.05;
+  }
+  .role { margin-top: 2px; color: #1a4f8b; font-size: 10.5pt; font-weight: 600; }
+  .contact { margin-top: 4px; color: #3d4a5c; font-size: 8.2pt; line-height: 1.35; }
+  .contact span { white-space: nowrap; }
+  .sep { color: #9aa6b5; padding: 0 5px; }
+  .photo {
+    width: 64px;
+    height: 80px;
+    object-fit: cover;
+    object-position: center 18%;
+    border: 1px solid #d5dce6;
+    border-radius: 2px;
+    flex: 0 0 auto;
+  }
+  h2 {
+    margin: 0 0 4px;
+    padding-bottom: 2px;
+    border-bottom: 1.4px solid #10233f;
+    color: #10233f;
+    font-size: 9.6pt;
+    letter-spacing: 0.7px;
+    text-transform: uppercase;
+    font-weight: 700;
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+  h2 .exp-years {
+    text-transform: none;
+    letter-spacing: 0;
+    font-weight: 600;
+    font-size: 9pt;
+    color: #666666;
+    margin-left: 6px;
+  }
+  .summary { color: #243041; }
+  .skills { width: 100%; border-collapse: collapse; }
+  .skills td { vertical-align: top; padding: 1.5px 0; }
+  .skills .k { width: 88px; color: #10233f; font-weight: 700; padding-right: 10px; white-space: nowrap; }
+  .job { padding-bottom: 6px; border-bottom: 1px solid #e6ebf2; }
+  .job:last-child { padding-bottom: 0; border-bottom: none; }
+  .job + .job { margin-top: 6px; }
+  .job-title-row, .row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+  }
+  .job h3 { font-size: 10pt; color: #191919; font-weight: 700; line-height: 1.25; }
+  .present-badge {
+    flex: 0 0 auto;
+    font-size: 8pt;
+    font-weight: 600;
+    color: #0a66c2;
+    background: #eaf4ff;
+    border-radius: 10px;
+    padding: 1px 7px;
+    line-height: 1.4;
+  }
+  .job-company { margin-top: 1px; color: #191919; font-size: 9.5pt; }
+  .job-meta { margin-top: 1px; color: #666666; font-size: 9pt; line-height: 1.35; }
+  ul { margin: 2px 0 0; padding-left: 15px; }
+  li { margin: 0.8px 0; }
+  .job ul { margin-top: 4px; list-style: none; padding-left: 0; }
+  .job li { position: relative; padding-left: 13px; }
+  .job li::before {
+    content: "★";
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: #191919;
+    font-size: 8pt;
+    line-height: 1.4;
+  }
+  .proj h3, .edu h3, .pub h3, .cert h3 { font-size: 9.8pt; color: #10233f; font-weight: 700; }
+  .proj + .proj { margin-top: 9px; }
+  .edu + .edu { margin-top: 3px; }
+  .edu-place { color: #4a5870; font-size: 9.2pt; font-weight: 400; }
+  .dates { color: #1a4f8b; font-weight: 600; font-size: 9.2pt; white-space: nowrap; }
+  .stack { margin-top: 2px; color: #243041; }
+  .stack b { color: #10233f; }
+  .pub p + p { margin-top: 1px; }
+  .refs { display: flex; gap: 24px; }
+  .refs > div { flex: 1; }
+  .refs h3 { font-size: 9.8pt; color: #10233f; margin-bottom: 1px; }
+  .refs p { color: #243041; margin-top: 1px; font-size: 9pt; }
+</style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Md. Mizanur Rahman</h1>
+      <div class="role">Software Engineer</div>
+      <div class="contact">
+        <span>Dhaka, Bangladesh</span><span class="sep">|</span>
+        <span>+880 1715-650787</span><span class="sep">|</span>
+        <span><a href="mailto:mizanurrahman.reyad@gmail.com">mizanurrahman.reyad@gmail.com</a></span>
+        <br />
+        <span>House 23, Road 01, Mehedibag, Adabor, Dhaka 1207</span>
+        <br />
+        <span><a href="https://www.mizanur.info">mizanur.info</a></span><span class="sep">|</span>
+        <span><a href="https://www.linkedin.com/in/md-mizanur-rahman-26496b205">linkedin.com/in/md-mizanur-rahman-26496b205</a></span><span class="sep">|</span>
+        <span><a href="https://github.com/mizaurrahman">github.com/mizaurrahman</a></span>
+      </div>
+    </div>
+    <img class="photo" src="../public/photo.jpg" alt="Md. Mizanur Rahman" />
+  </header>
+
+  <div class="block">
+    <h2>Summary</h2>
+    <p class="summary">
+      Software Engineer with 5+ years building production web and mobile products in Scrum teams. Strongest on React, Next.js, and Vue.js for the web, Quasar and React Native for mobile, and Laravel REST APIs on the backend. Works daily in Cursor with AI-assisted coding, AI model API integrations, and automations, and uses Cypress for end-to-end coverage on critical flows.
+    </p>
+  </div>
+
+  <div class="block keep">
+    <h2>Technical Skills</h2>
+    <table class="skills">
+      <tr><td class="k">Backend</td><td>PHP, Laravel, Blade, REST APIs, Microservices, Node.js, Express.js, NestJS, Python, FastAPI, SQLAlchemy, Alembic, JWT, Java, Spring Boot</td></tr>
+      <tr><td class="k">Frontend</td><td>React, Next.js, Redux, Vue.js, Quasar, Vuex, Micro Frontends, JavaScript (ES6+), HTML5, CSS3, Bootstrap 5</td></tr>
+      <tr><td class="k">Databases</td><td>MySQL, PostgreSQL, MongoDB, Redis, Kafka, SQLite, Firebase, RabbitMQ</td></tr>
+      <tr><td class="k">Mobile</td><td>Quasar, React Native, Flutter, Capacitor, iOS, Android</td></tr>
+      <tr><td class="k">Testing</td><td>Cypress, Test-Driven Development (TDD)</td></tr>
+      <tr><td class="k">DevOps</td><td>AWS (EC2, S3, CloudFront, Route53), Docker, Kubernetes, Terraform, Nginx, CI/CD Redeploy</td></tr>
+      <tr><td class="k">AI &amp; Dev</td><td>Cursor, AI-Assisted Development, AI Model API Integrations, Automations, AI Code Review, Local LLM Integration, Paperclip, OpenClaw</td></tr>
+      <tr><td class="k">Practices</td><td>Git, Agile, Scrum, SDLC, SOLID, UML</td></tr>
+      <tr><td class="k">Tools &amp; IDEs</td><td>Cursor, VS Code, IntelliJ IDEA, PyCharm, Jira, Trello, Shopify</td></tr>
+    </table>
+  </div>
+
+  <div class="block">
+    <h2>Experience <span class="exp-years">5 yrs 11 mos</span></h2>
+    <div class="job">
+      <div class="job-title-row">
+        <h3>Software Engineer</h3>
+        <span class="present-badge">Present</span>
+      </div>
+      <div class="job-company">Proficient Information Systems · Full-time</div>
+      <div class="job-meta">Feb 2022 – Present · 4 yrs 11 mos</div>
+      <div class="job-meta">Gulshan, Dhaka, Bangladesh · On-site</div>
+      <ul>
+        <li>Build Laravel REST APIs and AI integrations, including OpenAI résumé import and MCP support-ticket context.</li>
+        <li>Deploy and operate SuperCards on AWS with Docker, Terraform, Nginx, S3, and CloudFront.</li>
+      </ul>
+    </div>
+    <div class="job">
+      <h3>Software Developer</h3>
+      <div class="job-company">Pretty Group · Full-time</div>
+      <div class="job-meta">Jun 2021 – Jan 2022 · 8 mos</div>
+      <div class="job-meta">Gulshan, Dhaka, Bangladesh</div>
+      <ul>
+        <li>Built and maintained marketplace and hiring features with React, Next.js, Vue.js, Laravel, and MySQL.</li>
+      </ul>
+    </div>
+    <div class="job">
+      <h3>Software Developer</h3>
+      <div class="job-company">EastNetic · Part-time</div>
+      <div class="job-meta">Mar 2021 – Jun 2021 · 4 mos</div>
+      <div class="job-meta">Lithuania</div>
+      <ul>
+        <li>Built and maintained web scraping pipelines that delivered validated, structured data.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="block">
+    <h2>Selected Projects</h2>
+    <div class="proj">
+      <div class="row"><h3>SuperCards</h3><div class="dates">SaaS</div></div>
+      <p>Multi-tenant SaaS platform. Each customer works in its own workspace, with a Quasar web app and mobile builds in Quasar and React Native, backed by a Laravel API.</p>
+      <ul>
+        <li>Built AI résumé import with the OpenAI API that fills profile sections from an uploaded résumé.</li>
+        <li>Delivered tenant-aware web and mobile apps on a shared Laravel API.</li>
+        <li>Ran production on AWS with Docker and Terraform, with Cypress covering critical flows.</li>
+      </ul>
+      <p class="stack"><b>Stack:</b> Quasar, Vue.js, React Native, Laravel, Docker, AWS, Terraform, Cypress, OpenAI API · <a href="https://app.supercards.ca">app.supercards.ca</a></p>
+    </div>
+  </div>
+<div class="page2">
+  <div>
+    <div class="proj">
+      <div class="row"><h3>PennyPerfect</h3><div class="dates">SaaS</div></div>
+      <p>Paperless bookkeeping application for digitizing business documents, tracking income and expenses, and viewing bookkeeping and accounting reports from a secure dashboard.</p>
+      <ul>
+        <li>Built AI-driven bookkeeping for transactions, journal entries, and the chart of accounts.</li>
+        <li>Delivered income statement, balance sheet, and general ledger reports on the Laravel API.</li>
+      </ul>
+      <p class="stack"><b>Stack:</b> Quasar, Vue.js, Laravel, MySQL · <a href="https://app.pennyperfect.ca/">app.pennyperfect.ca</a></p>
+    </div>
+    <div class="proj">
+      <div class="row"><h3>Service Desk</h3><div class="dates">SaaS</div></div>
+      <p>Support-ticket platform that connects clients and the team, with ticket streams, email sync, public request forms, email templates, and canned responses.</p>
+      <ul>
+        <li>Connected AI agents to tickets through MCP so they can read redacted context and prepare fixes.</li>
+        <li>Built the ticket workspace with request intake from email inboxes and public web forms.</li>
+      </ul>
+      <p class="stack"><b>Stack:</b> Quasar, Vue.js, Laravel, MongoDB, IMAP, MCP · <a href="https://app.myservicedesk.ca">app.myservicedesk.ca</a></p>
+    </div>
+    <div class="proj">
+      <div class="row"><h3>Meet N Sync</h3><div class="dates">SaaS</div></div>
+      <p>Online booking and meeting workspace for planning, meetings, standups, workshops, and bookings. Clients book from a shared link, meet on Google Meet or Zoom, and keep tasks, files, and comments with the appointment.</p>
+      <ul>
+        <li>Built AI-driven scheduling and public booking pages with local payment options.</li>
+        <li>Integrated Google Meet, Google Calendar, and Zoom, and shipped the iOS and Android apps.</li>
+      </ul>
+      <p class="stack"><b>Stack:</b> Quasar, Vue.js, Laravel, Capacitor, Google Meet, Zoom · <a href="https://app.meetnsync.com">app.meetnsync.com</a> · <a href="https://play.google.com/store/apps/details?id=com.teamslice.meetnsync">Google Play</a></p>
+    </div>
+    <div class="proj">
+      <div class="row"><h3>PrettyMart BD</h3><div class="dates">Jul 2021</div></div>
+      <p>Multi-vendor marketplace for Bangladesh, with admin and vendor dashboards and role-based access.</p>
+      <p class="stack"><b>Stack:</b> React, Next.js, Redux, Laravel, MySQL · <a href="https://prettymartbd.com/">prettymartbd.com</a></p>
+    </div>
+  </div>
+
+  <div class="block keep">
+    <h2>Publication</h2>
+    <div class="pub">
+      <div class="row"><h3>Online Price Comparison Tool — Bangladeshi Perspective</h3><div class="dates">June 2020</div></div>
+      <p>2020 IEEE Region 10 Symposium (TENSYMP), Dhaka, 5–7 June 2020. Conference paper on comparing online prices from a Bangladeshi perspective.</p>
+      <p><a href="https://ieeexplore.ieee.org/document/9230862">ieeexplore.ieee.org/document/9230862</a></p>
+    </div>
+  </div>
+
+  <div class="block keep">
+    <h2>Certification</h2>
+    <div class="cert">
+      <div class="row"><h3>Java SE 7 Programmer</h3><div class="dates">60 Hours</div></div>
+      <p>Rosetta Technologies, Panthapath, Dhaka · Career ID 168290</p>
+    </div>
+  </div>
+
+  <div class="block keep">
+    <h2>Education</h2>
+    <div class="edu row"><h3>B.Sc. in Computer Science and Engineering <span class="edu-place">· United International University, Dhaka</span></h3><div class="dates">2016 – 2021</div></div>
+    <div class="edu row"><h3>Higher Secondary Certificate <span class="edu-place">· Thakurgaon Government College, Thakurgaon</span></h3><div class="dates">2012 – 2013</div></div>
+    <div class="edu row"><h3>Secondary School Certificate <span class="edu-place">· River View School, Thakurgaon</span></h3><div class="dates">2011</div></div>
+  </div>
+
+  <div class="block keep">
+    <h2>References</h2>
+    <div class="refs">
+      <div>
+        <h3>Reza Khan</h3>
+        <p>CEO, Proficient Information Systems</p>
+        <p><a href="https://www.linkedin.com/in/reza-khan-it-conquest/">linkedin.com/in/reza-khan-it-conquest</a></p>
+        <p>+1 (416) 473-9284<span class="sep">|</span>+880 13 1480 6014</p>
+      </div>
+      <div>
+        <h3>Md. Tanvir Rahman Khan</h3>
+        <p>Senior Platform Software Engineer, Oracle</p>
+        <p>Nashville, Tennessee</p>
+        <p><a href="https://www.linkedin.com/in/aeontanvir/">linkedin.com/in/aeontanvir</a></p>
+        <p>+1 (641) 233-9527</p>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>
