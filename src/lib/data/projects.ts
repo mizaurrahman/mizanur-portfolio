@@ -1,6 +1,9 @@
+export const projectFilters = ["All", "SaaS", "Mobile", "AI", "Marketplace"];
+
 export const projects = [
   {
     slug: "supercards",
+    filters: ["SaaS", "Mobile", "AI"],
     name: "SuperCards",
     category: "SaaS · Multi-tenant",
     url: "https://app.supercards.ca",
@@ -17,6 +20,7 @@ export const projects = [
   },
   {
     slug: "pennyperfect",
+    filters: ["SaaS", "AI"],
     name: "PennyPerfect",
     category: "SaaS · Bookkeeping",
     url: "https://app.pennyperfect.ca/",
@@ -31,6 +35,7 @@ export const projects = [
   },
   {
     slug: "servicedesk",
+    filters: ["SaaS", "AI"],
     name: "Service Desk",
     category: "SaaS · Support",
     url: "https://app.myservicedesk.ca",
@@ -45,6 +50,7 @@ export const projects = [
   },
   {
     slug: "meetnsync",
+    filters: ["SaaS", "Mobile", "AI"],
     name: "Meet N Sync",
     category: "SaaS · Collaboration",
     url: "https://app.meetnsync.com",
@@ -59,6 +65,7 @@ export const projects = [
   },
   {
     slug: "prettymart",
+    filters: ["Marketplace"],
     name: "PrettyMart BD",
     category: "Marketplace",
     url: "https://prettymartbd.com/",

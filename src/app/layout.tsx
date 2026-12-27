@@ -1,18 +1,12 @@
 import type { Metadata } from "next";
-import { Archivo, Space_Grotesk } from "next/font/google";
+import { Mulish, Raleway, Roboto } from "next/font/google";
 import { SiteShell } from "@/components/SiteShell";
 import { profile } from "@/lib/data/profile";
 import "./globals.css";
 
-const spaceGrotesk = Space_Grotesk({
-  subsets: ["latin"],
-  variable: "--font-display-loaded",
-});
-
-const archivo = Archivo({
-  subsets: ["latin"],
-  variable: "--font-body-loaded",
-});
+const roboto = Roboto({ subsets: ["latin"], variable: "--font-body", display: "swap" });
+const mulish = Mulish({ subsets: ["latin"], variable: "--font-heading", display: "swap" });
+const raleway = Raleway({ subsets: ["latin"], variable: "--font-nav", display: "swap" });
 
 export const metadata: Metadata = {
   title: `${profile.name} — ${profile.role}`,
@@ -28,7 +22,7 @@ export const metadata: Metadata = {
     url: "https://mizanur.info",
     siteName: profile.name,
     type: "website",
-    images: [{ url: "/photo.jpg" }],
+    images: [{ url: profile.photo }],
   },
 };
 
@@ -39,17 +33,13 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <head>
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `(function(){try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light'){document.documentElement.setAttribute('data-theme',t);}else if(window.matchMedia('(prefers-color-scheme: dark)').matches){document.documentElement.setAttribute('data-theme','dark');}}catch(e){}})();`,
-          }}
-        />
-      </head>
       <body
-        className={`${spaceGrotesk.variable} ${archivo.variable}`}
+        className={`${roboto.variable} ${mulish.variable} ${raleway.variable}`}
         suppressHydrationWarning
       >
+        <noscript>
+          <style>{".reveal{opacity:1;transform:none}.skill__bar{width:var(--value)}"}</style>
+        </noscript>
         <SiteShell>{children}</SiteShell>
       </body>
     </html>

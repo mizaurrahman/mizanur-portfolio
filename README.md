@@ -1,14 +1,14 @@
 # Md. Mizanur Rahman — Portfolio
 
-Personal portfolio rebuilt in a Velixo Demo 1–inspired Bento Suite layout.
+Personal portfolio rebuilt as a one-page dark layout inspired by the Craftivo portfolio design.
 
-Live target: [https://mizanur.info](https://mizanur.info)
+Live site: [https://mizanur.info](https://mizanur.info)
 
 ## Stack
 
 - Next.js App Router + TypeScript
-- Static export for Namecheap Stellar (`output: "export"`)
-- Content sourced from the captioned CV in `public/Md_Mizanur_Rahman_CV.pdf`
+- Static export (`output: "export"`)
+- Content in `src/lib/data/`
 
 ## Local
 
@@ -19,10 +19,15 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000).
 
-## Production build (Namecheap)
+## Deploy
+
+The site runs on the home server. The deploy script pulls the checked-out branch, runs `npm ci` and `npm run build`, and publishes `out/` to the nginx web root.
 
 ```bash
-npm run build
+cd ~/github-apps/mizanur-portfolio
+git fetch origin
+git switch craftivo-redesign
+~/github-apps/deploy-mizanur-portfolio.sh
 ```
 
-Upload the contents of `out/` to your hosting root. Keep `_legacy/` for the previous static site reference only — it is not part of the build.
+To roll back, run `git switch main` and rerun the deploy script.

@@ -1,14 +1,14 @@
-import { DockNav } from "@/components/DockNav";
+import { ScrollTop } from "@/components/ScrollTop";
+import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 
 export function SiteShell({ children }: { children: React.ReactNode }) {
   return (
-    <div className="site-shell">
-      <div className="page-frame">
-        <SiteHeader />
-        {children}
-      </div>
-      <DockNav />
-    </div>
+    <>
+      <SiteHeader />
+      {children}
+      <SiteFooter />
+      <ScrollTop />
+    </>
   );
 }
