@@ -5,32 +5,28 @@ import { useEffect, useState } from "react";
 import { SocialLinks } from "@/components/SocialLinks";
 import { profile } from "@/lib/data/profile";
 
-function useTyped(words: string[]) {
-  const [index, setIndex] = useState(0);
-  const [length, setLength] = useState(words[0].length);
-  const [deleting, setDeleting] = useState(true);
+function useTyped(text: string) {
+  const [length, setLength] = useState(text.length);
+  const [deleting, setDeleting] = useState(false);
 
   useEffect(() => {
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    const word = words[index];
-    const done = !deleting && length === word.length;
+    const done = !deleting && length === text.length;
     const empty = deleting && length === 0;
-    const delay = done ? 1600 : empty ? 300 : deleting ? 40 : 80;
+    const delay = done ? 2400 : empty ? 400 : deleting ? 45 : 110;
     const timer = window.setTimeout(() => {
       if (done) setDeleting(true);
-      else if (empty) {
-        setDeleting(false);
-        setIndex((value) => (value + 1) % words.length);
-      } else setLength((value) => value + (deleting ? -1 : 1));
+      else if (empty) setDeleting(false);
+      else setLength((value) => value + (deleting ? -1 : 1));
     }, delay);
     return () => window.clearTimeout(timer);
-  }, [words, index, length, deleting]);
+  }, [text, length, deleting]);
 
-  return words[index].slice(0, length);
+  return text.slice(0, length);
 }
 
 export function Hero() {
-  const typed = useTyped(profile.roles);
+  const typed = useTyped(profile.shortName);
 
   return (
     <section id="hero" className="hero">
@@ -43,13 +39,21 @@ export function Hero() {
         sizes="100vw"
       />
       <div className="container hero__content">
-        <h1>Hi, I&apos;m {profile.shortName}</h1>
-        <p className="hero__role">
-          <span className="sr-only">I&apos;m a {profile.roles.join(", ")}</span>
+        <h1>
+          <span className="sr-only">Hi, I&apos;m {profile.shortName}</span>
           <span aria-hidden="true">
-            I&apos;m {/^[AEIOU]/.test(typed) ? "an" : "a"} <span className="hero__typed">{typed}</span>
+            Hi, I&apos;m{" "}
+            <span className="hero__name">
+              <span className="hero__name-ghost">{profile.shortName}</span>
+              <span className="hero__typed">{typed}</span>
+            </span>
           </span>
-        </p>
+        </h1>
+        <ul className="hero__roles">
+          {profile.roles.map((role) => (
+            <li key={role}>{role}</li>
+          ))}
+        </ul>
         <SocialLinks className="social--center" />
       </div>
     </section>
